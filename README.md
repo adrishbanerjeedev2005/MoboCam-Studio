@@ -1,5 +1,5 @@
 # Mobocam Studio
-
+![image alt](https://i.ibb.co/Kxm275Fs/Screenshot-2026-11-30-023917.png)
 Turn your Android phone into a clean, low-latency **1080p HD Virtual Webcam** for Windows over **Wi-Fi** or **USB** — with a **built-in standalone Virtual Camera** (no OBS Studio required) and real-time **AI Portrait Background Blur**.
 
 ---
